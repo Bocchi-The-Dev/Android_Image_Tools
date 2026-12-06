@@ -25,7 +25,7 @@ detect_os() {
             OS_TYPE="debian"
         elif [[ "$ids" == *" rhel "* ]] || [[ "$ids" == *" fedora "* ]]; then
             OS_TYPE="rhel"
-        elif [[ "$ids" == *" arch "* ]] || [[ "$ids" == *" cachyos "* ]] || [[ "$ids" == *" manjaro "* ]] || [[ "$ids" == *" endeavouros "* ]]; then
+        elif [[ "$ids" == *" arch "* ]] || [[ "$ids" == *" cachyos "* ]] || [[ "$ids" == *" manjaro "* ]] || [[ "$ids" == *" endeavouros "* ]] || [[ "$ids" == *" artix "* ]]; then
             OS_TYPE="arch"
         else
             echo -e "${RED}Unsupported Operating System (ID=${ID}, ID_LIKE=${ID_LIKE}).${RESET}"
